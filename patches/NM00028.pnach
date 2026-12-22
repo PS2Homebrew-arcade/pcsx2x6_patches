@@ -4,12 +4,21 @@ gametitle=Druaga Online - The Story of Aon
 author=kozanryusui
 description=Use full-height progressive video
 patch=1,EE,004016C0,word,24100010
+// The game draws full frames with this patch. Turn off deinterlacing.
+gsinterlacemode=1
 
 [60FPS]
 author=kozanryusui
 description=Run at 60 frames per second
 patch=1,EE,00127DD0,word,2405003C
 patch=1,EE,00128340,word,2405003C
+
+[NO MAINTENANCE WINDOW]
+author=kozanryusui
+description=Disable the fixed 02:00 to 07:00 maintenance window
+// Game version 1.65: always take the branch that clears the maintenance flag.
+// Shop closing-time settings and network-error checks do not change.
+patch=1,EE,003B1A64,word,1000007F
 
 [TOWER IP ADDRESS]
 author=kozanryusui
