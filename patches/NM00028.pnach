@@ -4,6 +4,8 @@ gametitle=Druaga Online - The Story of Aon
 author=kozanryusui
 description=Use full-height progressive video
 patch=1,EE,004016C0,word,24100010
+// The game draws full frames with this patch. Turn off deinterlacing.
+gsinterlacemode=1
 
 [60FPS]
 author=kozanryusui
